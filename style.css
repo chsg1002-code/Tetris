@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0a0a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Courier New', monospace;
+  color: #fff;
+}
+
+#app {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* Sidebars */
+#sidebar-left,
+#sidebar-right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 130px;
+}
+
+.panel {
+  background: #12122a;
+  border: 1px solid #2a2a5a;
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+}
+
+.panel-title {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #6060c0;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+#score,
+#level,
+#lines {
+  font-size: 26px;
+  font-weight: bold;
+  color: #c8c8ff;
+}
+
+/* Game board */
+#game-area {
+  position: relative;
+}
+
+#board {
+  display: block;
+  border: 2px solid #3a3a8a;
+  border-radius: 4px;
+  background: #080818;
+  box-shadow: 0 0 30px rgba(80, 80, 200, 0.3);
+}
+
+/* Next piece canvas */
+#next-canvas {
+  display: block;
+  margin: 0 auto;
+  background: #080818;
+  border-radius: 4px;
+}
+
+/* Controls panel */
+.controls-panel {
+  text-align: left;
+}
+
+.control-row {
+  font-size: 11px;
+  color: #8080c0;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.key {
+  background: #1e1e4a;
+  border: 1px solid #3a3a8a;
+  border-radius: 3px;
+  padding: 2px 5px;
+  font-size: 10px;
+  color: #a0a0ff;
+  white-space: nowrap;
+}
+
+/* Overlay */
+#overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 8, 24, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+#overlay.hidden {
+  display: none;
+}
+
+#overlay-content {
+  text-align: center;
+}
+
+#overlay-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #a0a0ff;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
+}
+
+#overlay-score {
+  font-size: 14px;
+  color: #8080c0;
+  margin-bottom: 24px;
+  min-height: 20px;
+}
+
+#overlay-btn {
+  background: #2a2a7a;
+  color: #c8c8ff;
+  border: 1px solid #5050c0;
+  border-radius: 4px;
+  padding: 10px 30px;
+  font-size: 14px;
+  font-family: inherit;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+#overlay-btn:hover {
+  background: #3a3ab0;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>테트리스</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="sidebar-left">
+      <div class="panel">
+        <div class="panel-title">점수</div>
+        <div id="score">0</div>
+      </div>
+      <div class="panel">
+        <div class="panel-title">레벨</div>
+        <div id="level">1</div>
+      </div>
+      <div class="panel">
+        <div class="panel-title">라인</div>
+        <div id="lines">0</div>
+      </div>
+    </div>
+
+    <div id="game-area">
+      <canvas id="board" width="300" height="600"></canvas>
+      <div id="overlay" class="hidden">
+        <div id="overlay-content">
+          <div id="overlay-title"></div>
+          <div id="overlay-score"></div>
+          <button id="overlay-btn">시작</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="sidebar-right">
+      <div class="panel">
+        <div class="panel-title">다음</div>
+        <canvas id="next-canvas" width="120" height="120"></canvas>
+      </div>
+      <div class="panel controls-panel">
+        <div class="panel-title">조작</div>
+        <div class="control-row"><span class="key">←→</span> 이동</div>
+        <div class="control-row"><span class="key">↑</span> 회전</div>
+        <div class="control-row"><span class="key">↓</span> 빠르게</div>
+        <div class="control-row"><span class="key">Space</span> 즉시 낙하</div>
+        <div class="control-row"><span class="key">P</span> 일시정지</div>
+      </div>
+    </div>
+  </div>
+  <script src="tetris.js"></script>
+</body>
+</html>
